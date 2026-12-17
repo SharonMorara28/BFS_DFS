@@ -1,0 +1,50 @@
+--BREADTH  FIRST SEARCH ALGORITHM 
+
+BFS(Graph, start)
+
+1. Create an empty queue Q.
+2. Mark all vertices as unvisited.
+3. Mark start as visited.
+4. Enqueue(start).
+
+5. WHILE Q is not empty DO
+
+      vertex = Dequeue(Q)
+
+      PRINT vertex
+
+      FOR each adjacent vertex u DO
+
+          IF u is not visited THEN
+
+              Mark u as visited.
+
+              Enqueue(u).
+
+          END IF
+
+      END FOR
+
+   END WHILE
+
+6. STOP
+
+--DEPTH  FIRST  SEARCH  ALGORITHM 
+
+DFS(Graph, vertex)
+
+1. Mark vertex as visited.
+
+2. PRINT vertex.
+
+3. FOR each adjacent vertex u DO
+
+       IF u is not visited THEN
+
+           DFS(Graph, u).
+
+       END IF
+
+   END FOR
+
+4. STOP
