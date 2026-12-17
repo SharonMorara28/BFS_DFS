@@ -1,6 +1,5 @@
 --BREADTH  FIRST SEARCH ALGORITHM 
 
-BFS(Graph, start)
 
 1. Create an empty queue Q.
 2. Mark all vertices as unvisited.
@@ -31,7 +30,6 @@ BFS(Graph, start)
 
 --DEPTH  FIRST  SEARCH  ALGORITHM 
 
-DFS(Graph, vertex)
 
 1. Mark vertex as visited.
 
