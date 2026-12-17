@@ -5,7 +5,7 @@ It provides a template of both algorithms and also a flowchart.
 ---
 
 ##CONTENTS
-This repository contains a flowchart diagram image, a text file outlining the algorithm and two C files implementing both algorithms.
+This repository contains a text file outlining the algorithm and two C files implementing both algorithms.
 The code is clear and concise and is suitable for learning purposes.
 
 #FOLDER_STRUCTURE
